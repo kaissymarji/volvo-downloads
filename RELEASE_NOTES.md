@@ -14,7 +14,7 @@
 ## Unchanged
 
 - P1, P2, and P3 PIN search code and bundled ESP firmware match the regular Volvo Suite v60.9.21 release.
-- The existing $5 single-VIN and $50 72-hour in-app access checks remain. This public installer asset can be downloaded without paying; payment is required for protected VIN access in the app.
+- The existing $5 single-VIN and $50 72-hour access checks remain. The installer is delivered only after V200 sign-in and paid-access verification on the [Volvo Diag Pro download page](https://downloads.carkeyecu.com/volvo-diag.html).
 - Key, remote, and module sync write templates remain in the build.
 
 ## Verification
