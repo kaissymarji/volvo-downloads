@@ -20,10 +20,10 @@
 ## Unchanged
 
 - P1, P2, and P3 PIN search code and bundled ESP firmware match the regular Volvo Suite v60.9.21 release.
-- The existing $5 single-VIN and $50 72-hour access checks remain. The installer is delivered only after V200 sign-in and paid-access verification on the [Volvo Diag Pro download page](https://downloads.carkeyecu.com/volvo-diag.html).
+- Current installer downloads are available only to the authorized V200 administrator through the [Volvo Diag Pro download page](https://downloads.carkeyecu.com/volvo-diag.html).
 - Key, remote, and module sync write templates remain in the build.
 
-For a P1/P2 CEM without an electronic VIN, a technician-entered VIN is checked against paid access but cannot be electronically matched to that CEM. Enter the VIN of the vehicle being serviced.
+For a P1/P2 CEM without an electronic VIN, a technician-entered VIN cannot be electronically matched to that CEM. Enter the VIN of the vehicle being serviced.
 
 ## Verification
 
